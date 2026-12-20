@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./data-header.svg" alt="Animasi: query SQL diketik lalu hasilnya menjadi grafik" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Halo%2C+saya+Owen+Elden+%F0%9F%91%8B;Incoming+Data+Analyst+Intern+%40+Blibli;SQL+%C2%B7+Data+Cleaning+%C2%B7+Dashboard" alt="Halo, saya Owen Elden" />
+
+<img src="./data-header.svg" alt="Animasi: query SQL diketik lalu hasilnya menjadi grafik" width="100%" />
 
 <br/>
 
